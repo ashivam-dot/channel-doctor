@@ -1,43 +1,50 @@
 {
- "at": "2026-11-26T13:01:10+00:00",
+ "at": "2026-11-30T14:14:38+00:00",
  "channels": {
   "kyun-hua": {
    "name": "Kyun Hua",
-   "summary": "15 uploads in the last 7 days (feed shows the latest 15); videos older than 24 h: median 177 views, best 1173, worst 12",
-   "road": "99 subscribers (7.3 subscribers per 1,000 views); route both; 67 days to the deadline; 1.4 subscribers/day; expanded sub line ~295 days away; full sub line ~664 days away; Shorts-views and watch-hour totals unavailable (public numbers only); go/no-go: watch hours and qualified views unknown (no fresh Analytics numbers for this channel)",
-   "health": "The channel generates strong peaks above 1,000 views on major national news and sports, but subscriber growth (99 total, 1.4/day) is far too slow to reach YPP targets within the 67-day deadline window.",
+   "summary": "3 uploads in the last 7 days (feed shows the latest 15); videos older than 24 h: median 177 views, best 1175, worst 12",
+   "road": "99 subscribers (7.3 subscribers per 1,000 views); route both; 63 days to the deadline; 0.6 subscribers/day; expanded sub line ~624 days away; full sub line ~1402 days away; Shorts-views and watch-hour totals unavailable (public numbers only); go/no-go: watch hours and qualified views unknown (no fresh Analytics numbers for this channel)",
+   "health": "The channel shows strong reach potential on breaking national politics and major sports (1k+ views), but its current growth rate of 0.6 subscribers/day will not reach YPP before the deadline without sharpening topic selection.",
    "working": [
-    "National political and sports breaking news stories generate top view peaks (e.g., UP Congress-SP seat sharing at 1,173 views, KL Rahul record at 1,102 views).",
-    "Subscriber conversion rate is decent at 7.3 subscribers per 1,000 views."
+    "High-interest national political developments and major sports news drive peak view counts (UP election news reached 1,175 views, KL Rahul news reached 1,102 views).",
+    "Subscriber conversion rate of 7.3 per 1,000 views is solid when videos achieve broad reach."
    ],
    "not_working": [
-    "Minor regional regulatory and local commercial news stories severely underperform (e.g., Bisleri safety issue at 12–27 views, Karnataka bike taxis at 14 views).",
-    "System run reliability and private analytics (watch time / qualified Shorts views) are currently untracked."
+    "Hyper-local regulatory items and repeated niche news underperform drastically (Bisleri safety updates got 12 and 27 views; Karnataka bike taxis got 15 views).",
+    "Publishing timing shows wide gaps (up to 149 hours between recent uploads), missing real-time news search trends."
    ],
-   "ypp_lever": "Shift automated topic weights heavily toward national politics and major sports trends to increase baseline views per Short, maximizing daily subscriber conversion before the 31 January 2027 deadline.",
+   "ypp_lever": "Shift topic selection weights toward national election politics and major sports updates to consistently hit 1k+ view brackets, leveraging the 7.3 sub/1k view conversion rate to bridge the remaining 401 subscriber gap before the 63-day deadline.",
    "inauthentic_risk": {
     "level": "medium",
-    "why": "Automated news voiceovers over government/public domain photos risk being classified as generic repetitive content by YPP human reviewers; needs clear original editorial hooks and structured visual variety."
+    "why": "Using synthetic Gemini TTS paired with static public domain photos risks triggering YouTube's automated content flags if narrative structures feel repetitive; ensure distinct script hooks, clear original journalistic context, and visual variation per frame."
    },
    "recommendations": [
     {
-     "change": "Adjust news scraping topic weights in code to prioritize national politics and major cricket/sports, while filtering out local consumer or city-level regulatory news.",
-     "evidence": "Top performing topics (Congress UP election: 1,173 views; KL Rahul: 1,102 views) outpace regional news (Bisleri case: 12–27 views; Karnataka taxi: 14 views) by up to 90x.",
+     "change": "Adjust topic selection logic to prioritize major national political events and high-profile sports beats over hyper-local news.",
+     "evidence": "Hypothesis based on recent top performers (1,175 and 1,102 views for UP politics and KL Rahul vs 12-27 views for local Bisleri/Karnataka items).",
+     "target": "topics",
+     "risk": "low",
+     "auto_ok": false
+    },
+    {
+     "change": "Insert a standardized automated spoken and visual subscribe prompt in the final 3 seconds of every Short.",
+     "evidence": "With 7.3 subs/1k views, boosting conversion efficiency on 1k+ view videos directly shortens the timeline to 500 subscribers.",
      "target": "code",
      "risk": "low",
      "auto_ok": true
     },
     {
-     "change": "Embed a standardized spoken or visual subscribe call-to-action prompt into the end template of every generated Short script.",
-     "evidence": "Current pace of 1.4 subscribers/day leaves the channel ~295 days away from Expanded YPP, missing the 67-day deadline window.",
-     "target": "code",
+     "change": "Deduplicate story subjects in the queue to prevent immediate re-runs of the same topic within short windows.",
+     "evidence": "Bisleri videos published 2 hours apart scored 27 and 12 views; Ramayana updates published close together scored 66 and 218 views.",
+     "target": "topics",
      "risk": "low",
-     "auto_ok": true
+     "auto_ok": false
     },
     {
-     "change": "Add an original key takeaway text graphic overlay in the first 3 seconds of every video to establish narrative commentary.",
-     "evidence": "Human YPP reviewers reject simple TTS news aggregators lacking original editorial framing or visible insight.",
-     "target": "format",
+     "change": "Investigate and fix automation reliability logging to ensure consistent daily trend monitoring.",
+     "evidence": "Automation run history, health, and test status are unreadable in channel diagnostic output.",
+     "target": "ops",
      "risk": "medium",
      "auto_ok": false
     }
@@ -46,46 +53,8 @@
   },
   "pangaea": {
    "name": "Pangaea Nights",
-   "summary": "0 uploads in the last 7 days (feed shows the latest 15); videos older than 24 h: median 69 views, best 1280, worst 8",
-   "road": "45 subscribers (4.6 subscribers per 1,000 views); route both; 67 days to the deadline; 0.3 subscribers/day; expanded sub line ~1592 days away; full sub line ~3342 days away; Shorts-views and watch-hour totals unavailable (public numbers only); go/no-go: watch hours and qualified views unknown (no fresh Analytics numbers for this channel)",
-   "health": "The channel is critically stalled with zero uploads or pipeline runs in the last 7 days, completely halting progress toward YPP.",
-   "working": [
-    "Top performing Short reached 1,280 views ('The biggest elephants stood over 4 meters tall #Shorts').",
-    "Subscriber conversion rate remains solid at 4.6 subscribers per 1,000 views when content reaches viewers."
-   ],
-   "not_working": [
-    "Complete pipeline halt with 0 automation script, short, or episode runs in the last 7 days.",
-    "Internal build tags (e.g. 'pangaea-nights:2026-10-23-last-day-dinosaurs') are leaking into public YouTube tags across all 14 recent uploads.",
-    "Shorts view distribution is erratic with a low median of 69 views and minimum of 8 views."
-   ],
-   "ypp_lever": "Restore automation pipeline execution immediately to resume daily Shorts and bi-weekly long-form sleep documentaries, as lost consistency is severely inflating time to the 500-sub finish line.",
-   "inauthentic_risk": {
-    "level": "medium",
-    "why": "Public tag leakage displaying raw developer build strings combined with repetitive single-fact title structures signals low-touch automated template content to YPP reviewers. Clean up tag sanitization in code."
-   },
-   "recommendations": [
-    {
-     "change": "Investigate and resolve the failing automation workflow runs to resume scheduled publishing.",
-     "evidence": "0 automation runs across all 7 pipeline tasks and 0 published videos in the last 7 days.",
-     "target": "ops",
-     "risk": "high",
-     "auto_ok": false
-    },
-    {
-     "change": "Filter out internal build and tracking tags from public tag metadata output in the publishing module.",
-     "evidence": "14 of 14 recent uploads expose raw internal string tags like 'pangaea-nights:2026-10-23-last-day-dinosaurs'.",
-     "target": "code",
-     "risk": "low",
-     "auto_ok": true
-    },
-    {
-     "change": "Pivot Shorts title formulas to emphasize accessible comparative superlatives over obscure taxon names.",
-     "evidence": "The elephant size video hit 1,280 views versus obscure taxa like Opabinia (8 views) and Kelenken (48 views).",
-     "target": "topics",
-     "risk": "medium",
-     "auto_ok": false
-    }
-   ],
+   "summary": "0 uploads in the last 7 days (feed shows the latest 15); videos older than 24 h: median 69 views, best 1284, worst 8",
+   "road": "45 subscribers (4.6 subscribers per 1,000 views); route both; 63 days to the deadline; 0.1 subscribers/day; expanded sub line ~6370 days away; full sub line ~13370 days away; Shorts-views and watch-hour totals unavailable (public numbers only); go/no-go: watch hours and qualified views unknown (no fresh Analytics numbers for this channel)",
    "title_lint": [
     "14 of the latest 14 public uploads carry pipeline tags in their public tags (e.g. Y_zpVf53Hwc: pangaea-nights:2026-10-23-last-day-dinosaurs)"
    ]
@@ -93,138 +62,54 @@
   "kahaani-chaos": {
    "name": "Kahaani Chaos",
    "summary": "0 uploads in the last 7 days (feed shows the latest 15); videos older than 24 h: median 9 views, best 24, worst 1",
-   "road": "16 subscribers (65.3 subscribers per 1,000 views); route shorts; 67 days to the deadline; 0.0 subscribers/day; expanded sub line unknown pace; full sub line unknown pace; Shorts-views and watch-hour totals unavailable (public numbers only)",
-   "health": "The publishing pipeline is completely stalled with zero automated runs or uploads in the past 7 days, leaving the channel dormant at 16 subscribers.",
-   "working": [
-    "Strong lifetime subscriber conversion rate (65.3 subs per 1,000 views across total views)",
-    "High retention on top-performing Shorts (up to 86.7% average percentage viewed)",
-    "Strict adherence to original Hindi storytelling lore preventing policy violations"
-   ],
-   "not_working": [
-    "Zero automated uploads or system runs in the last 7 days (last upload was 552 hours ago)",
-    "Zero subscribers converted across all 8 recent scored Shorts",
-    "Low view count overall with a median of 9 views per video"
-   ],
-   "ypp_lever": "Resume automated daily publishing immediately to restart view accumulation and subscriber conversion before the 31 January 2027 YPP cutoff.",
-   "inauthentic_risk": {
-    "level": "low",
-    "why": "The channel uses original, scripted 1996 Hindi rural lore with strict character rules; ensure synthetic voice disclosures are checked in upload metadata to satisfy YPP reviewer guidelines."
-   },
-   "recommendations": [
-    {
-     "change": "Investigate and restart the automated publish workflow to fill the reserved 13:00 and 19:00 IST release slots.",
-     "evidence": "0 workflow runs and 0 uploads in the last 7 days; latest upload occurred 552 hours ago.",
-     "target": "ops",
-     "risk": "low",
-     "auto_ok": false
-    },
-    {
-     "change": "Add an automated end-frame caption prompt encouraging viewers to subscribe for daily 1996 Sannatpur stories.",
-     "evidence": "0 subscribers were converted across the 8 scored Shorts in the learnings file despite retention reaching 86.7%.",
-     "target": "code",
-     "risk": "low",
-     "auto_ok": true
-    },
-    {
-     "change": "Update title generator logic to append the brand suffix '| सन्नाटपुर' onto all video titles universally.",
-     "evidence": "Titles featuring '| सन्नाटपुर' reached up to 24 views (606h ago), whereas unbranded titles averaged lower engagement.",
-     "target": "code",
-     "risk": "low",
-     "auto_ok": true
-    }
-   ],
+   "road": "16 subscribers (65.3 subscribers per 1,000 views); route shorts; 63 days to the deadline; 0.1 subscribers/day; expanded sub line ~6776 days away; full sub line ~13776 days away; Shorts-views and watch-hour totals unavailable (public numbers only)",
    "title_lint": []
   },
   "orbitwire": {
    "name": "Orbitwire",
-   "summary": "8 uploads in the last 7 days (feed shows the latest 15); videos older than 24 h: median 1054 views, best 1526, worst 48",
-   "road": "67 subscribers (1.3 subscribers per 1,000 views); route both; 67 days to the deadline; 0.7 subscribers/day; expanded sub line ~606 days away; full sub line ~1306 days away; exact: Shorts views 90d 29849, long-form hours 365d 0.0, net subscribers 28d 30; go/no-go: 4,000 h by 15 Dec: have 0.0, need 200.0 h/day, pace 0.0 h/day: NO-GO (pace 0.0% of the need); 8,000 h by 1 Feb (doubled bar): have 0.0, need 117.6 h/day, pace 0.0 h/day: NO-GO (pace 0.0% of the need); 10M qualified views/90d by 15 Dec: have 29,849, need 498,839/day, pace 332/day: NO-GO (pace 0.1% of the need); 20M qualified views/90d by 1 Feb (doubled bar): have 29,849, need 294,010/day, pace 332/day: NO-GO (pace 0.1% of the need)",
-   "health": "Orbitwire is posting consistently and securing decent baseline views on obituary Shorts, but severely lacks topic variety and subscriber conversion mechanics to reach YPP requirements before the deadline.",
+   "summary": "8 uploads in the last 7 days (feed shows the latest 15); videos older than 24 h: median 952 views, best 38319, worst 79",
+   "road": "89 subscribers (1.0 subscribers per 1,000 views); route both; 63 days to the deadline; 2.2 subscribers/day; expanded sub line ~186 days away; full sub line ~411 days away; exact: Shorts views 90d 30469, long-form hours 365d 0.0, net subscribers 28d 13; go/no-go: 4,000 h by 15 Dec: have 0.0, need 250.0 h/day, pace 0.0 h/day: NO-GO (pace 0.0% of the need); 8,000 h by 1 Feb (doubled bar): have 0.0, need 125.0 h/day, pace 0.0 h/day: NO-GO (pace 0.0% of the need); 10M qualified views/90d by 15 Dec: have 30,469, need 623,434/day, pace 339/day: NO-GO (pace 0.1% of the need); 20M qualified views/90d by 1 Feb (doubled bar): have 30,469, need 312,362/day, pace 339/day: NO-GO (pace 0.1% of the need)",
+   "title_lint": []
+  },
+  "atlas": {
+   "name": "Atlas in Numbers",
+   "summary": "15 uploads in the last 7 days (feed shows the latest 15); videos older than 24 h: median 1 views, best 22, worst 0",
+   "road": "32 subscribers (120.8 subscribers per 1,000 views); route both; 63 days to the deadline; 0.0 subscribers/day; expanded sub line unknown pace; full sub line unknown pace; Shorts-views and watch-hour totals unavailable (public numbers only); go/no-go: watch hours and qualified views unknown (no fresh Analytics numbers for this channel)",
+   "health": "The channel maintains flawless pipeline execution, but near-zero view velocity (median 1 view across recent uploads) signals that the Shorts algorithm is not testing or seeding these clustered, dry data visualizations.",
    "working": [
-    "High upload consistency with minimal workflow failure (1 of 315 runs failed)",
-    "Obituary topics ('kind:death') reliably deliver above-baseline views with a 1.218x lift across 47 scored Shorts",
-    "Cyclone news content shows high audience retention (111.7% average retention across 4 scored Shorts)"
+    "Reliable pipeline execution with 0 failures across 12 publisher runs in the last 7 days",
+    "Consistent daily volume maintaining 15 uploads across the last week"
    ],
    "not_working": [
-    "Subscribers pace (0.7/day) is far too slow to reach 500 or 1,000 subscribers before the deadline (~606 days away for expanded YPP)",
-    "Severe topic over-concentration on celebrity/public figure deaths, risking YPP rejection for repetitive template content",
-    "Zero long-form watch time accumulated (0.0 hours), missing out on the watch-hour YPP path"
+    "Severe algorithmic stall: 15 recent uploads have produced a median of 1 view (best 22, multiple 0s)",
+    "Unspaced burst publishing: videos drop in clusters spaced only 3-4 hours apart (e.g., 14h, 17h, 21h), cannibalizing Shorts feed testing windows",
+    "Dry, academic title framing (e.g., 'Places Ranked by Government Salary Spending', 'Who Gets the Second Slice of National Income?') that fails to provoke curiosity"
    ],
-   "ypp_lever": "Increase subscriber conversion on high-performing Shorts by adding automated visual and spoken call-to-action prompts, as subscriber growth is the binding constraint to reaching Expanded YPP.",
+   "ypp_lever": "Shift title templates and topic filtering toward visceral, contrasting country comparisons rather than dry economic indicators, giving the Shorts shelf an immediate curiosity hook to kickstart impressions.",
    "inauthentic_risk": {
     "level": "medium",
-    "why": "A YouTube reviewer may flag the channel for repetitive template content due to consecutive 'Person, Title, Dies at Age' obituary titles. Fix: Diversify title structures and mix non-death breaking news topics."
+    "why": "A reviewer auditing 15 videos of rotating globe stats with formulaic data readouts risks flagging the channel as templated or programmatic content. Every Short must deliver an analytical takeaway or surprising explanation, not just raw figures mapped to coordinates."
    },
    "recommendations": [
     {
-     "change": "Increase weight for high-retention news categories like cyclones and natural disasters in topic selection code",
-     "evidence": "category:cyclone holds a 1.35x lift and 111.7% retention across 4 Shorts vs category:death at 1.204x lift and 52.1% retention",
-     "target": "code",
+     "change": "Enforce a strict 10-to-12-hour spacing between scheduled Shorts instead of clustering three videos within 7 hours",
+     "evidence": "Recent videos are published at 14h, 17h, 21h and 38h, 41h, 45h, giving early uploads zero algorithmic breathing room before the next video drops",
+     "target": "timing",
      "risk": "low",
-     "auto_ok": true
+     "auto_ok": false
     },
     {
-     "change": "Implement automated verbal and visual subscribe call-to-action overlays in the final 5 seconds of each Short",
-     "evidence": "Current subscriber conversion rate is 1.3 subs per 1,000 views with 67 total subs, placing the 500-sub finish line 606 days away",
-     "target": "code",
-     "risk": "low",
-     "auto_ok": true
-    },
-    {
-     "change": "Vary title structures for obituary stories to reduce formulaic repetition across recent uploads",
-     "evidence": "14 out of the 15 most recent uploads follow the exact format '[Name], [Role], Dies at [Age]'",
+     "change": "Replace indicator-style title templates ('Places Ranked by...', 'Who Gets the Second Slice...') with direct contrast hooks ('X vs Y: The Shocking Gap in...')",
+     "evidence": "Dry titles ('Places Ranked by Female Employment', 'Places Where Men Use Formal Banking') netted 0-1 views, whereas comparative or extreme titles ('Which Country Has the MOST Young Girls?', 'Is INDIA Near the Top...') accounted for the channel's top view peaks (22 and 7 views)",
      "target": "titles",
      "risk": "low",
      "auto_ok": false
     },
     {
-     "change": "Test longer-form compilation videos combining related trending stories to start building watch hours",
-     "evidence": "Long-form watch time is currently 0.0 hours out of the 3,000 hours required for expanded YPP",
-     "target": "format",
-     "risk": "medium",
-     "auto_ok": false
-    }
-   ],
-   "title_lint": []
-  },
-  "atlas": {
-   "name": "Atlas in Numbers",
-   "summary": "15 uploads in the last 7 days (feed shows the latest 15); videos older than 24 h: median 1 views, best 10, worst 0",
-   "road": "32 subscribers (45.4 subscribers per 1,000 views); route both; 67 days to the deadline; 0.0 subscribers/day; expanded sub line unknown pace; full sub line unknown pace; Shorts-views and watch-hour totals unavailable (public numbers only); go/no-go: watch hours and qualified views unknown (no fresh Analytics numbers for this channel)",
-   "health": "The channel has reliable publishing infrastructure and strong subscriber conversion per view, but near-zero impression reach threatens the 67-day YPP deadline.",
-   "working": [
-    "Publisher script reliability is 100% with 0 failures across 18 runs.",
-    "Subscriber conversion baseline is high at 45.4 subscribers per 1,000 views."
-   ],
-   "not_working": [
-    "Severe lack of view distribution, with videos older than 24 hours yielding a median of 1 view and 6 out of 15 videos receiving 0 views.",
-    "Dry, academic title formatting (e.g., 'Places Ranked by Government Salary Spending') fails to provoke curiosity in the Shorts feed."
-   ],
-   "ypp_lever": "Modify title generation code to produce curiosity-driven comparison titles rather than dry dataset names, driving initial click-through/stay rates in the Shorts feed to unlock view volume.",
-   "inauthentic_risk": {
-    "level": "medium",
-    "why": "High-frequency automated data renders risk being categorized by YPP reviewers as generic template content if videos lack distinct narrative storytelling and visual variety."
-   },
-   "recommendations": [
-    {
-     "change": "Update title template code to generate high-curiosity contrast questions highlighting top/bottom extremes instead of formal dataset names.",
-     "evidence": "Abstract titles like 'Which Major Country Lags in Urban Clean Cooking?' generated 0 views, whereas top performer 'Women in the Labor Force' reached 10 views.",
-     "target": "code",
-     "risk": "low",
-     "auto_ok": true
-    },
-    {
-     "change": "Add an automated end-screen subscribe prompt visual to the video generation code.",
-     "evidence": "Channel subscriber conversion is strong at 45.4 subs per 1,000 views; an explicit callout will capitalize on view growth.",
-     "target": "code",
-     "risk": "low",
-     "auto_ok": true
-    },
-    {
-     "change": "Focus topic selection on high-interest named country rivalries (e.g. USA, India, China, Russia) rather than abstract regional indexes.",
-     "evidence": "'Russia vs India' (4 views) and 'USA vs Saudi Arabia' (1 view) outperform generic index ranks like 'Global Gap in Urban Sanitation' (0 views).",
+     "change": "Blacklist bureaucratic and abstract macroeconomic datasets (e.g., government salary spending, formal banking percentages) in favor of high-relatability human metrics",
+     "evidence": "Abstract fiscal topics scored 0 views across 24h+ of exposure ('Places Ranked by Government Salary Spending', 'Places Where Men Use Formal Banking')",
      "target": "topics",
-     "risk": "low",
+     "risk": "medium",
      "auto_ok": false
     }
    ],
@@ -232,40 +117,40 @@
   },
   "mool-katha": {
    "name": "Mool Katha",
-   "summary": "0 uploads in the last 7 days (feed shows the latest 15); videos older than 24 h: median 56 views, best 465, worst 4",
-   "road": "11 subscribers (3.6 subscribers per 1,000 views); route shorts; 67 days to the deadline; 0.1 subscribers/day; expanded sub line ~6846 days away; full sub line ~13846 days away; Shorts-views and watch-hour totals unavailable (public numbers only)",
-   "health": "Channel growth is completely stalled due to severe automation pipeline failures resulting in zero uploads over the past 7 days.",
+   "summary": "0 uploads in the last 7 days (feed shows the latest 15); videos older than 24 h: median 56 views, best 467, worst 4",
+   "road": "12 subscribers (3.9 subscribers per 1,000 views); route shorts; 63 days to the deadline; 0.1 subscribers/day; expanded sub line ~3416 days away; full sub line ~6916 days away; Shorts-views and watch-hour totals unavailable (public numbers only)",
+   "health": "The channel has completely stalled due to severe automation pipeline failures, resulting in zero uploads over the past 7 days.",
    "working": [
-    "Subscriber conversion rate is strong at 3.6 subscribers per 1,000 views, indicating content resonates when published.",
-    "Curiosity-driven titles focusing on prominent Ramayana mysteries (e.g., 465 views and 281 views) consistently outperform generic lore."
+    "Strong subscriber conversion baseline of 3.9 subscribers per 1,000 views.",
+    "Curiosity-driven titles focusing on specific dramatic secrets or emotional moments from Ramayana generate higher view peaks (up to 467 views)."
    ],
    "not_working": [
-    "Publishing pipeline reliability is broken, with 21 out of 28 Lite lane runs failing in the last 7 days and 0 uploads published.",
-    "High variance in video reach, with view counts swinging from a peak of 465 down to 4 views across 15 videos."
+    "Automation pipeline is broken with 23 of 28 Lite lane runs failing over the last 7 days, halting all recent publishing.",
+    "Publishing gap of over 12 days (newest video published 295 hours ago) severely restricts view accumulation toward YPP thresholds."
    ],
-   "ypp_lever": "Restore automation reliability immediately to resume consistent daily uploads, unlocking the channel's strong 3.6 subs/1k views conversion rate toward the 500 subscriber finish line.",
+   "ypp_lever": "Fix the Lite lane automation workflow to restore daily publishing consistency, as zero uploads eliminate all subscriber and view growth opportunities.",
    "inauthentic_risk": {
     "level": "medium",
-    "why": "Scripture story Shorts using synthetic voices or static visuals risk being flagged as repetitive or reused content by YPP reviewers unless original research, unique narrative commentary, and varied visuals are clearly present."
+    "why": "Automated scriptural Shorts risk YPP refusal for repetitive or generic template content if generated with plain text/images; human-like narrative structure, varied visual pacing, and original commentary are required."
    },
    "recommendations": [
     {
-     "change": "Resolve the root cause of the 21 failed Lite lane automation runs to restore consistent automated publishing.",
-     "evidence": "21 of 28 automation runs failed in the last 7 days, resulting in 0 published videos in the last 198 hours.",
+     "change": "Investigate and resolve the Lite lane automation script failures causing 23 out of 28 run errors.",
+     "evidence": "23 of 28 Lite lane runs failed in the past 7 days, leaving 0 uploads in the last week and the newest video at 295 hours old.",
      "target": "ops",
-     "risk": "high",
+     "risk": "medium",
      "auto_ok": false
     },
     {
-     "change": "Increase script selection weight toward Ramayana mystery/curiosity topics in the topic generator config.",
-     "evidence": "Ramayana mystery titles reached up to 465 views, while lower-interest lore titles received as few as 4 views.",
-     "target": "code",
+     "change": "Update title generation template to prioritize specific emotional and mystery hooks based on high-performing video patterns.",
+     "evidence": "Videos centered on high-curiosity questions reached top views (467, 282, 248, 179 views) compared to lower-performing factual queries (4, 14, 15 views).",
+     "target": "titles",
      "risk": "low",
      "auto_ok": false
     },
     {
-     "change": "Add an explicit spoken call-to-action and pinned comment prompt asking viewers to subscribe for daily scripture facts.",
-     "evidence": "Channel has 11 subscribers and needs 500 for expanded YPP; sub conversion is the main lever to reach the deadline.",
+     "change": "Add an automated end-frame overlay or caption calling for viewers to subscribe for daily scripture stories.",
+     "evidence": "Current channel subscriber count is 12 (3.9 subs per 1k views); subscriber conversion is the primary constraint to reach Expanded YPP.",
      "target": "format",
      "risk": "low",
      "auto_ok": false
@@ -276,50 +161,51 @@
   "scam-autopsy": {
    "name": "Scam Autopsy",
    "summary": "0 uploads in the last 7 days (feed shows the latest 15); videos older than 24 h: median 19 views, best 30, worst 2",
-   "road": "4 subscribers (57.1 subscribers per 1,000 views); route longform; 67 days to the deadline; 0.0 subscribers/day; expanded sub line unknown pace; full sub line unknown pace; Shorts-views and watch-hour totals unavailable (public numbers only); go/no-go: watch hours and qualified views unknown (no fresh Analytics numbers for this channel)",
-   "title_lint": []
-  },
-  "universe": {
-   "name": "Universe Receipts",
-   "summary": "6 uploads in the last 7 days (feed shows the latest 15); videos older than 24 h: median 1135 views, best 1511, worst 176",
-   "road": "134 subscribers (2.9 subscribers per 1,000 views); route shorts; 67 days to the deadline; 0.5 subscribers/day; expanded sub line ~732 days away; full sub line ~1732 days away; Shorts-views and watch-hour totals unavailable (public numbers only)",
-   "health": "The channel maintains strong view baselines on matured Shorts (1,000+ median views), but subscriber conversion (2.9 per 1,000 views) is currently too slow to hit YPP thresholds before the January 31 deadline.",
+   "road": "4 subscribers (57.1 subscribers per 1,000 views); route longform; 63 days to the deadline; 0.0 subscribers/day; expanded sub line unknown pace; full sub line unknown pace; Shorts-views and watch-hour totals unavailable (public numbers only); go/no-go: watch hours and qualified views unknown (no fresh Analytics numbers for this channel)",
+   "health": "The channel is entirely stalled with zero uploads or studio runs in over 40 days, halting all YPP progress despite a strong initial subscriber conversion rate.",
    "working": [
-    "Older matured Shorts consistently cross 1,000 to 1,511 views with topics focused on extreme planetary conditions and historical space missions (e.g., Jupiter, Apollo 11).",
-    "Automation execution is 100% reliable with zero pipeline failures in the last 7 days."
+    "High subscriber conversion hypothesis at 57.1 subscribers per 1,000 views",
+    "Clean title and tag metadata with zero deterministic lint warnings"
    ],
    "not_working": [
-    "Subscriber conversion rate is very low (2.9 per 1,000 views, 0.5 subs/day), projecting 732 days to reach the 500-sub threshold against a 67-day deadline.",
-    "High upload frequency within a short window (6 videos in 44 hours) shows severely diminished initial view velocity (94–311 views per video)."
+    "Complete pipeline halt with 0 automation or analytics runs in the last 7 days",
+    "No content published in over 1,052 hours (~43 days)",
+    "Very low view accumulation with a median of 19 views per video across only 4 total videos"
    ],
-   "ypp_lever": "Implement explicit spoken and pinned-comment subscriber prompts tied to series promises, as subscriber conversion is the primary binding constraint to reaching 500/1,000 subscribers before the 31 January 2027 rule change.",
+   "ypp_lever": "Restore the automation pipeline to resume consistent publishing, as accumulating watch hours and subscribers before the 63-day deadline requires active uploads.",
    "inauthentic_risk": {
-    "level": "low",
-    "why": "Videos use verified two-source facts ('receipts'). To avoid YPP refusal for repetitive automated templates, ensure distinct imagery, custom pacing, and original narrative points for every Short."
+    "level": "medium",
+    "why": "Automated scam breakdown channels risk being flagged for repetitive or template content if visual assets and voiceover patterns lack distinct variation; ensure each video carries unique source research, varied visual assets, and original commentary."
    },
    "recommendations": [
     {
-     "change": "Add an explicit contextual call-to-action to subscribe in the final 3 seconds and pin a call-to-subscribe comment on every published Short.",
-     "evidence": "Conversion rate is currently 2.9 subscribers per 1,000 views, projecting 732 days to reach 500 subscribers, well beyond the 67-day deadline.",
-     "target": "format",
+     "change": "Investigate and resolve the failure in the automated cloud studio pipeline to resume regular video production.",
+     "evidence": "0 cloud studio runs in the last 7 days and 1,052 hours since the last published video.",
+     "target": "ops",
      "risk": "low",
      "auto_ok": false
     },
     {
-     "change": "Space out upload timing to maintain 2-3 peak slots per day rather than publishing 6 videos in under 44 hours.",
-     "evidence": "Shorts published >200h ago with proper spacing hit median 1,135 views, whereas recent clustered uploads (<44h) yield 94 to 311 views.",
-     "target": "timing",
-     "risk": "low",
-     "auto_ok": false
-    },
-    {
-     "change": "Focus topic selection on high-performing sub-niches like unexpected planetary facts and Apollo/NASA mission surprises.",
-     "evidence": "Titles like 'Jupiter Will Outlive...' (1,511 views) and 'Coldest Planet...' (1,457 views) outperform niche hardware stories like 'Space Detector...' (94 views).",
+     "change": "Focus upcoming scam investigation topics on high-search, currently active consumer scams to increase initial impression volume.",
+     "evidence": "Median views are currently 19 per video with top video reaching only 30 views.",
      "target": "topics",
+     "risk": "low",
+     "auto_ok": false
+    },
+    {
+     "change": "Add explicit subscribe calls and end-screen video links in episode scripts to leverage viewer interest into channel subscriptions and session watch time.",
+     "evidence": "Current sub conversion rate is high at 57.1 subs per 1,000 views but total sub count is only 4.",
+     "target": "format",
      "risk": "low",
      "auto_ok": false
     }
    ],
+   "title_lint": []
+  },
+  "universe": {
+   "name": "Universe Receipts",
+   "summary": "15 uploads in the last 7 days (feed shows the latest 15); videos older than 24 h: median 284 views, best 1047, worst 113",
+   "road": "139 subscribers (3.0 subscribers per 1,000 views); route shorts; 63 days to the deadline; 0.7 subscribers/day; expanded sub line ~505 days away; full sub line ~1205 days away; Shorts-views and watch-hour totals unavailable (public numbers only)",
    "title_lint": []
   }
  },
